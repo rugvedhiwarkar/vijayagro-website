@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vijay Agro Centre — Seeds, Fertilizers & Crop Protection | Sihora, Bhandara</title>
+<meta name="description" content="Vijay Agro Centre, Sihora — your trusted agri-inputs partner since 1990. Quality seeds, fertilizers, pesticides, bio-products and farm supplies for farmers across Tumsar and Bhandara district, Maharashtra.">
+<link rel="icon" href="logo.png">
+<style>
+  :root{
+    --dark:#1c3f4d; --deep:#12303b; --green:#2f8f5b; --green-dark:#237046;
+    --cream:#faf9f5; --mint:#e7f3ec; --sky:#dcebf2; --line:#d8e4ea;
+    --ink:#233038; --muted:#5c6f78;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;padding:12px 22px;border-radius:40px;transition:.15s;font-size:15px}
+  .btn-wa{background:#25d366;color:#fff}
+  .btn-wa:hover{background:#1eb457}
+  .btn-call{background:var(--dark);color:#fff}
+  .btn-call:hover{background:var(--deep)}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(250,249,245,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--dark);font-size:19px;letter-spacing:.2px}
+  .brand img{width:42px;height:42px;border-radius:50%}
+  .nav-links{display:flex;gap:26px;font-weight:600;color:var(--muted);font-size:15px}
+  .nav-links a:hover{color:var(--dark)}
+  .nav .btn{padding:9px 18px;font-size:14px}
+  @media(max-width:760px){.nav-links{display:none}}
+
+  .hero{background:radial-gradient(1200px 500px at 80% -10%,var(--sky),transparent),linear-gradient(160deg,var(--mint),#cfe6f0);padding:60px 0 70px;text-align:center;position:relative;overflow:hidden}
+  .hero .logo{width:170px;height:170px;border-radius:50%;box-shadow:0 12px 34px rgba(28,63,77,.22);margin-bottom:22px}
+  .since{display:inline-block;background:#fff;color:var(--green-dark);font-weight:700;font-size:13px;letter-spacing:1px;padding:6px 16px;border-radius:30px;margin-bottom:16px;box-shadow:0 2px 8px rgba(28,63,77,.08)}
+  h1{font-size:44px;color:var(--dark);letter-spacing:.3px;line-height:1.1;margin-bottom:14px}
+  .hero p.lead{font-size:19px;color:#37525f;max-width:620px;margin:0 auto 10px}
+  .loc{color:var(--muted);font-size:15px;margin-bottom:26px}
+  .hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  @media(max-width:560px){h1{font-size:32px}.hero .logo{width:130px;height:130px}}
+
+  section{padding:64px 0}
+  .eyebrow{color:var(--green);font-weight:700;letter-spacing:1.5px;font-size:13px;text-transform:uppercase;text-align:center}
+  h2{font-size:30px;color:var(--dark);text-align:center;margin:8px 0 10px}
+  .sub{color:var(--muted);text-align:center;max-width:640px;margin:0 auto 40px;font-size:16px}
+
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.grid{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 24px;transition:.15s}
+  .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(28,63,77,.1)}
+  .card .ic{width:52px;height:52px;border-radius:14px;background:var(--mint);display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:14px}
+  .card h3{font-size:18px;color:var(--dark);margin-bottom:6px}
+  .card p{color:var(--muted);font-size:14.5px}
+
+  .about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+  @media(max-width:760px){.about-grid{grid-template-columns:1fr;gap:26px}}
+  .about h2{text-align:left;margin-top:6px}
+  .about .eyebrow{text-align:left}
+  .about p{color:#41565f;font-size:16px;margin-bottom:14px}
+  .stats{display:flex;gap:30px;margin-top:22px}
+  .stat b{display:block;font-size:30px;color:var(--green);line-height:1}
+  .stat span{color:var(--muted);font-size:14px}
+  .about-card{background:linear-gradient(160deg,var(--dark),var(--deep));color:#fff;border-radius:20px;padding:34px}
+  .about-card h4{font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#a9cbd8;margin-bottom:16px}
+  .lic-row{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:14px}
+  .lic-row:last-child{border-bottom:none}
+  .lic-row span{color:#bfd7e0}
+  .lic-row b{font-weight:600;text-align:right}
+
+  .contact{background:linear-gradient(160deg,var(--mint),var(--sky))}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  @media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+  .ct-card{background:#fff;border-radius:18px;padding:30px}
+  .ct-card h3{color:var(--dark);font-size:20px;margin-bottom:18px}
+  .ct-line{display:flex;gap:13px;align-items:flex-start;margin-bottom:16px}
+  .ct-line .ci{font-size:20px;line-height:1.4}
+  .ct-line div b{display:block;color:var(--ink);font-size:15px}
+  .ct-line div span{color:var(--muted);font-size:14.5px}
+  .ct-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+  .hours{background:var(--cream);border-radius:12px;padding:16px 18px;font-size:14.5px;color:var(--muted)}
+  .hours b{color:var(--ink)}
+
+  footer{background:var(--deep);color:#cfe0e7;padding:34px 0;font-size:13.5px}
+  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  .foot .gst{color:#8fb4c2}
+  .foot a{color:#cfe0e7}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand"><img src="logo.png" alt="Vijay Agro Centre logo">Vijay Agro Centre</div>
+    <nav class="nav-links">
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-call" href="tel:+919881527395">Call Now</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <img class="logo" src="logo.png" alt="Vijay Agro Centre">
+    <div class="since">SERVING FARMERS SINCE 1990</div>
+    <h1>Vijay Agro Centre</h1>
+    <p class="lead">Your trusted partner for quality seeds, fertilizers and crop protection — helping farmers of the Bhandara region grow better, season after season.</p>
+    <p class="loc">📍 Near Bank of India, Sihora 441915 · Tal. Tumsar, Dist. Bhandara, Maharashtra</p>
+    <div class="hero-btns">
+      <a class="btn btn-wa" href="https://wa.me/919881527395" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+      <a class="btn btn-call" href="tel:+919881527395">📞 9881527395</a>
+      <a class="btn btn-ghost" href="https://maps.google.com/?q=Vijay+Agro+Centre+Sihora+Bhandara" target="_blank" rel="noopener">🧭 Directions</a>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="wrap">
+    <div class="eyebrow">What We Offer</div>
+    <h2>Everything your farm needs</h2>
+    <p class="sub">A complete range of agri-inputs under one roof — sourced from trusted brands and stored right, so your crop gets the best start.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">🌾</div><h3>Seeds</h3><p>Certified paddy, vegetable and field-crop seeds — hybrid and research varieties suited to local conditions.</p></div>
+      <div class="card"><div class="ic">🧪</div><h3>Fertilizers</h3><p>Urea, DAP, NPK complexes, single nutrients and water-soluble fertilizers for every growth stage.</p></div>
+      <div class="card"><div class="ic">🛡️</div><h3>Crop Protection</h3><p>Insecticides, fungicides and herbicides to keep pests and disease away and protect your yield.</p></div>
+      <div class="card"><div class="ic">🌱</div><h3>Bio-Products</h3><p>Bio-fertilizers, biostimulants and micronutrients for healthier soil and stronger plants.</p></div>
+      <div class="card"><div class="ic">💧</div><h3>Irrigation & Sprayers</h3><p>Spray pumps, irrigation materials and accessories to make field work easier and more efficient.</p></div>
+      <div class="card"><div class="ic">🤝</div><h3>Expert Guidance</h3><p>Three decades of on-ground experience — honest advice on what to use, how much, and when.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow">About Us</div>
+      <h2>A name farmers have trusted for over 30 years</h2>
+      <p>Established in 1990 in Sihora, Vijay Agro Centre has grown alongside the farmers we serve. From a small counter to a complete agri-inputs centre, our promise has stayed the same — genuine products, fair prices, and advice you can rely on.</p>
+      <p>We are a fully licensed and GST-registered dealer for seeds, fertilizers and pesticides, serving villages across Tumsar and Bhandara district.</p>
+      <div class="stats">
+        <div class="stat"><b>1990</b><span>Established</span></div>
+        <div class="stat"><b>30+</b><span>Years serving</span></div>
+        <div class="stat"><b>1000s</b><span>Farmers served</span></div>
+      </div>
+    </div>
+    <div class="about-card">
+      <h4>Licensed &amp; Registered</h4>
+      <div class="lic-row"><span>GSTIN</span><b>27ABCPH6300F1Z7</b></div>
+      <div class="lic-row"><span>Pesticide Licence</span><b>LCID0820221786BHA</b></div>
+      <div class="lic-row"><span>Seed Licence</span><b>LCSD0420221004BHA</b></div>
+      <div class="lic-row"><span>Fertilizer Licence</span><b>LCRFD0520220248BHA</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="eyebrow">Visit Us</div>
+    <h2>Come see us at the shop</h2>
+    <p class="sub">Drop by, call, or message us on WhatsApp — we are always happy to help.</p>
+    <div class="contact-grid">
+      <div class="ct-card">
+        <h3>Get in touch</h3>
+        <div class="ct-line"><div class="ci">📍</div><div><b>Address</b><span>Near Bank of India, Sihora 441915<br>Tal. Tumsar, Dist. Bhandara, Maharashtra</span></div></div>
+        <div class="ct-line"><div class="ci">📞</div><div><b>Phone</b><span>9881527395 · 9422833565</span></div></div>
+        <div class="ct-line"><div class="ci">💬</div><div><b>WhatsApp</b><span>9881527395</span></div></div>
+        <div class="ct-btns">
+          <a class="btn btn-wa" href="https://wa.me/919881527395" target="_blank" rel="noopener">Message on WhatsApp</a>
+          <a class="btn btn-call" href="tel:+919881527395">Call</a>
+        </div>
+      </div>
+      <div class="ct-card">
+        <h3>Shop hours</h3>
+        <div class="ct-line"><div class="ci">🕘</div><div><b>Monday – Saturday</b><span>9:00 AM – 8:00 PM</span></div></div>
+        <div class="ct-line"><div class="ci">🌾</div><div><b>Sunday</b><span>Open during sowing season</span></div></div>
+        <div class="hours">During the kharif and rabi sowing seasons we stay open through the week to make sure you get your inputs on time. Call ahead to confirm stock of a specific product.</div>
+        <div class="ct-btns" style="margin-top:16px">
+          <a class="btn btn-ghost" style="border-color:var(--dark);color:var(--dark)" href="https://maps.google.com/?q=Vijay+Agro+Centre+Sihora+Bhandara" target="_blank" rel="noopener">🧭 Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div>© 1990–2026 Vijay Agro Centre, Sihora · <span class="gst">GSTIN 27ABCPH6300F1Z7</span></div>
+    <div><a href="tel:+919881527395">9881527395</a> · <a href="https://wa.me/919881527395" target="_blank" rel="noopener">WhatsApp</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
